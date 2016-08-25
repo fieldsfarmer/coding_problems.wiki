@@ -3,4 +3,4 @@
 ~| Python | JavaScript
 ------------ | ------------ | -------------
 string sort| ```''.join(sorted('bca')) # 'abc'``` | ```'bca'.split('').sort().join(''); //'abc'```
-class      |                                      |
+sort array ```a = [[3,4],[1,5]]``` |  ``` a.sort(key=lambda x: x[0])```  |  ```a.sort(function(i,j){return i[0]-j[0]})```
