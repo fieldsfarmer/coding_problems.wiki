@@ -5,5 +5,5 @@ Python
 
 JavaScript
 ```js
-'bca'.split('').sort()
+'bca'.split('').sort().join('') // 'abc'
 ```
