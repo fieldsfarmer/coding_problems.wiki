@@ -2,6 +2,7 @@
 
 ## Comparison of Python and JavaScript
 [split](./python-vs-js-on-split)
+[return a sorted string](./return-a-sorted-string)
 
 ~| Python | JavaScript
 ------------ | ------------ | -------------
