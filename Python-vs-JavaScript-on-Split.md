@@ -1,5 +1,5 @@
 JavaScript (Node.js v6.7.0)
-'''js
+```js
 var s = 'abc';
 s.split();   // [ 'abc' ]
 s.split(''); // [ 'a', 'b', 'c' ]
@@ -9,10 +9,10 @@ s.split(''); // [ 'a', 'b', 'c' ]
 
 ''.split();     // [ '' ]
 ''.split(' ');  // [ '' ]
-'''
+```
 
 Python 2
-'''python
+```python
 s = 'abc'
 s.split()    // ['abc']
 s.split('')  // error! empty separator
@@ -23,4 +23,4 @@ list(s)      // ['a', 'b', 'c']
 
 ''.split()     // []
 ''.split(' ')  // ['']
-'''
+```
