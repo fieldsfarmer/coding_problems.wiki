@@ -1,4 +1,7 @@
-#### Python VS JavaScript VS Java VS C++
+# Some notes
+
+## Comparison of Python and JavaScript
+[split](./)
 
 ~| Python | JavaScript
 ------------ | ------------ | -------------
