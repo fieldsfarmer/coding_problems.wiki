@@ -1,7 +1,7 @@
 # Some notes
 
 ## Comparison of Python and JavaScript
-[split](./)
+[split](./python-vs-js-on-split)
 
 ~| Python | JavaScript
 ------------ | ------------ | -------------
