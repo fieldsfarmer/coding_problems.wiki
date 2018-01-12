@@ -5,3 +5,5 @@
 * [to lower case or upper case](https://github.com/fieldsfarmer/coding_problems/blob/master/lower_upper.cpp)
 
 * [map and set example](https://github.com/fieldsfarmer/coding_problems/blob/master/map_set_example.cpp)
+
+* [lambda comparator](./lambda-comparator)
