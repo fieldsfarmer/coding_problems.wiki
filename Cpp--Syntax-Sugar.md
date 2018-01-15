@@ -7,3 +7,5 @@
 * [map and set example](https://github.com/fieldsfarmer/coding_problems/blob/master/map_set_example.cpp)
 
 * [lambda comparator](./lambda-comparator)
+
+* [quick sort](https://github.com/fieldsfarmer/coding_problems/blob/master/quick_sort.cpp)
